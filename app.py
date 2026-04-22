@@ -2,6 +2,9 @@ import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 
+# Nieves Bartolo Marco Antonio
+# Reynoso Ortega Valeria
+
 df = pd.read_csv("nba_all_elo.csv")
 
 # Convertir fecha
